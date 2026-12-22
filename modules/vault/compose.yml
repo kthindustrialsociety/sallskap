@@ -3,7 +3,7 @@ name: sallskap
 services:
   # No published ports: only Caddy can reach it, over Compose's own network.
   vaultwarden:
-    image: ghcr.io/dani-garcia/vaultwarden:1.37.5
+    image: ghcr.io/dani-garcia/vaultwarden:1.38.0
     user: "10002:10002"
     restart: unless-stopped
     mem_limit: 256m
